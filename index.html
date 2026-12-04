@@ -167,12 +167,26 @@
   /* team */
   .team{padding:0 0 clamp(56px,8vw,96px)}
   .people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
-  .person{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:start}
-  .person img{width:120px;height:150px;object-fit:cover;object-position:50% 20%}
-  .person h3{margin:0;font-size:24px}
-  .person .role{margin:2px 0 8px;font-size:15px;color:var(--blue)}
-  .person p{margin:0;font-size:16px;line-height:1.6;color:var(--body)}
-  .about-link{margin-top:28px}
+  .person{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:28px;align-items:start}
+  .person > div:last-child{padding-top:8px}
+  .person img{width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;object-position:50% 22%}
+  .person .desc{aspect-ratio:4/5;height:auto}
+  .person h3{margin:0;font-size:32px;line-height:1.15}
+  .person .role{margin:6px 0 12px;font-size:15px;color:var(--blue)}
+  .person p{margin:0;font-size:16px;line-height:1.65;color:var(--body)}
+  .about-cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:clamp(48px,7vw,80px);background:var(--ink);color:var(--paper);text-decoration:none;overflow:hidden}
+  .about-cta .ph{overflow:hidden;min-height:100%;background:#FDFDFD}
+  .about-cta img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:35% 60%;opacity:.6;transition:transform .6s ease,opacity .6s ease}
+  .about-cta:hover img,.about-cta:focus-visible img{transform:scale(1.04);opacity:.75}
+  .about-cta .desc{background:#3A4753;color:#F2F6F9;border:0}
+  .ac-body{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center}
+  .ac-body .kick{color:#B9CCDA;margin:0 0 14px;font-size:14px;letter-spacing:.04em}
+  .ac-body h3{margin:0;font-size:clamp(26px,3vw,36px);line-height:1.2;color:#FDFDFD}
+  .ac-body p{margin:16px 0 0;font-size:16px;line-height:1.7;color:#D5DDE3}
+  .ac-go{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-top:26px;padding:13px 20px;background:#FDFDFD;color:var(--ink);font-size:16px;font-weight:700}
+  .ac-go i{font-style:normal;transition:transform .3s ease}
+  .about-cta:hover .ac-go i,.about-cta:focus-visible .ac-go i{transform:translateX(5px)}
+  .about-cta:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
 
   /* footer */
   footer{background:var(--ink);color:#E6EBEF;padding:clamp(48px,7vw,72px) 0}
@@ -188,6 +202,8 @@
   @media (max-width:860px){
     .mast .lede,.how .intro,.lead,.example,.braille .cols{grid-template-columns:minmax(0,1fr)}
     .grid,.people{grid-template-columns:minmax(0,1fr)}
+    .about-cta{grid-template-columns:minmax(0,1fr)}
+    .about-cta img{min-height:0;aspect-ratio:16/9}
     .modes,.offers{grid-template-columns:minmax(0,1fr)}
     .mode,.mode+.mode{padding:20px 0;border-left:0}
     .mode+.mode{border-top:1px solid var(--rule)}
@@ -201,8 +217,8 @@
     .card{grid-template-columns:110px minmax(0,1fr);gap:16px}
     .card h3{font-size:20px}
     .card .audio{margin-left:-126px}
-    .person{grid-template-columns:96px minmax(0,1fr)}
-    .person img{width:96px;height:120px}
+    .person{grid-template-columns:140px minmax(0,1fr);gap:18px;align-items:start}
+    .person h3{font-size:26px}
   }
   @media (max-width:380px){ .brand span .en, .brand span{display:none} }
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -392,7 +408,15 @@
           <div><h3>Rose</h3><p class="role"><span class="en">Founder and editor-in-chief · New York</span><span class="zh">创始人、主编 · 纽约</span></p><p><span class="en">Chinese and English editions, audio production, and communication.</span><span class="zh">负责中英文写作、音频制作和对外沟通。</span></p></div>
         </div>
       </div>
-      <p class="about-link"><a class="more" href="about.html"><span class="en">Read why we are called Duchamp, and what the elephant in our logo means</span><span class="zh">读一读我们为什么叫“笃象”，以及刊标里那头大象的含义（英文版）</span></a></p>
+      <a class="about-cta" href="about.html">
+        <div class="ph"><img src="assets/elephant-press-color.png" alt=""><span class="desc"><b><span class="en">Image description</span><span class="zh">图像描述</span></b><span class="en">A colour illustration: a huge elephant fills the corner of a room, while a news crew stands with their backs to it, filming an interview.</span><span class="zh">一幅彩色插画：一头巨大的大象挤在房间的角落里，一组新闻记者背对着它，正在拍摄采访。</span></span></div>
+        <div class="ac-body">
+          <p class="kick"><span class="en">About us · The story behind our name</span><span class="zh">关于我们 · 名字背后的故事</span></p>
+          <h3><span class="en">Why “Duchamp”? And why is there an elephant in our logo?</span><span class="zh">为什么叫“笃象”？刊标里为什么有一头大象？</span></h3>
+          <p><span class="en">Our name honours Marcel Duchamp, who rejected art made only for the eye. Our logo hides three elephants: a person, a way of knowing, and a gap. Here is why each one is there.</span><span class="zh">我们的名字致敬马塞尔·杜尚，他反对只为眼睛服务的艺术。我们的刊标里藏着三头大象：一个人、一种认识世界的方式，还有一道鸿沟。它们为什么会在那里，答案都在这一页。</span></p>
+          <span class="ac-go"><span class="en">Read our story</span><span class="zh">阅读我们的故事（英文版）</span><i aria-hidden="true">→</i></span>
+        </div>
+      </a>
     </div>
   </section>
 </main>
