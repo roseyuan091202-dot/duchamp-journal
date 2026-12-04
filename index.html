@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duchamp Journal 笃象 · English archive</title>
+<meta name="description" content="Duchamp Journal is a bilingual, non-profit science journal started by high-school students in Guangzhou and New York. Every piece is published in Chinese and English, as text and as audio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Noto+Serif+SC:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FDFDFD; --wash:#F2F6F9; --rule:#DDE4E9;
+    --ink:#2E3A45; --body:#44525E; --mute:#5C6975; --blue:#4E7692;
+    --sage:#EEF0EA; --straw:#F5F2E9; --lilac:#EFEEF3;
+    --head:"Libre Caslon Text","Noto Serif SC","Songti SC",Georgia,serif;
+    --text:"Atkinson Hyperlegible","PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
+    --sc:"Noto Serif SC","Songti SC",serif;
+    --wrap:1120px; --gut:clamp(16px,4vw,40px);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+  h1,h2,h3{font-family:var(--head);font-weight:400}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+  .u{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#AEBAC3;text-underline-offset:5px}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* language: every piece of copy exists twice */
+  html[lang="en"] .zh{display:none!important}
+  html[lang="zh-CN"] .en{display:none!important}
+  html[lang="zh-CN"] body{font-size:16.5px;line-height:1.85}
+  html[lang="zh-CN"] h1,html[lang="zh-CN"] h2,html[lang="zh-CN"] h3{font-family:var(--sc);letter-spacing:.02em}
+
+  /* top bar */
+  .top{border-bottom:1px solid var(--rule);background:var(--paper);position:sticky;top:0;z-index:5}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:0 0 auto}
+  .brand img{width:42px;height:42px;object-fit:contain}
+  .brand span{font-family:var(--head);font-size:17px}
+  .brand b{font-family:var(--sc);font-weight:400;letter-spacing:.12em;margin-left:6px}
+  .bar{display:flex;align-items:center;gap:22px}
+  nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:15px}
+  nav a{text-decoration:none;color:var(--mute)}
+  nav a:hover{color:var(--ink)}
+  .tools{display:flex;gap:8px}
+  .tog{font:inherit;font-size:14px;line-height:1;min-height:36px;padding:9px 12px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+  .tog:hover{border-color:var(--mute)}
+  .tog[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .tog .dot{width:8px;height:8px;border-radius:50%;border:1px solid currentColor}
+  .tog[aria-pressed="true"] .dot{background:currentColor}
+  .banner{display:none;background:var(--ink);color:var(--paper);font-size:15px;padding:10px 0}
+  body.listen .banner{display:block}
+
+  /* listen mode: photos give way to the description a listener hears */
+  .ph{position:relative}
+  .desc{display:none;background:var(--wash);border:1px solid var(--rule);padding:16px 18px;font-size:15px;line-height:1.65;color:var(--ink);height:100%}
+  .desc b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#6E7A58;margin-bottom:6px;font-weight:700}
+  body.listen .ph img{display:none}
+  body.listen .ph .desc{display:block}
+
+  /* masthead */
+  .mast{padding:clamp(48px,8vw,96px) 0 clamp(40px,6vw,64px)}
+  .mast h1{margin:0;font-size:clamp(38px,6.6vw,76px);line-height:1.08;letter-spacing:-.01em;max-width:13em}
+  .mast h1 em{font-style:italic;color:var(--blue)}
+  html[lang="zh-CN"] .mast h1 em{font-style:normal}
+  .mast .lede{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:clamp(28px,4vw,44px);padding-top:24px;border-top:1px solid var(--ink)}
+  .mast .lede p{margin:0;font-size:19px;line-height:1.65;color:var(--body)}
+  .facts{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.55;color:var(--mute)}
+  .facts li{padding:10px 0;border-bottom:1px solid var(--rule)}
+  .facts li:first-child{padding-top:0}
+  .facts strong{display:block;color:var(--ink);font-size:16px}
+
+  /* section heads */
+  .sh{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid var(--ink);padding-top:14px;margin:0 0 28px}
+  .sh h2{margin:0;font-family:var(--text);font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+  .sh span{font-size:14px;color:var(--mute);font-style:italic}
+
+  /* stories */
+  .kick{font-size:14px;color:var(--blue);margin:0 0 8px}
+  .tlink{text-decoration:none}
+  .tlink:hover h3,.tlink:focus-visible h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:#AEBAC3}
+  .imglink{display:block;overflow:hidden;text-decoration:none}
+  .imglink img{transition:transform .5s ease}
+  .imglink:hover img{transform:scale(1.03)}
+  .acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:14px}
+  .more{font-size:15px;color:var(--blue);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+  .say{font:inherit;font-size:14px;line-height:1;min-height:34px;padding:8px 12px 8px 10px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+  .say:hover{border-color:var(--mute)}
+  .say svg{width:12px;height:12px;fill:currentColor}
+  .say[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+  .no-tts .say{display:none}
+  .story.has-audio .acts .say{display:none}
+  .card.has-audio .acts{display:none}
+  .audio{margin-top:14px}
+  .audio .al{margin:0 0 6px;font-size:14px;color:var(--ink);font-weight:700}
+  .audio audio{display:block;width:100%;max-width:440px;height:40px}
+  .audio .cr{margin:6px 0 0;font-size:13px;color:var(--mute)}
+
+  .lead{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start;padding-bottom:clamp(48px,7vw,80px)}
+  .lead .imglink{background:#111}
+  .lead img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:60% 50%}
+  .lead h3{margin:0;font-size:clamp(28px,3.3vw,40px);line-height:1.2;letter-spacing:-.005em}
+  .lead p.dek{margin:16px 0 0;color:var(--body)}
+
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,4vw,48px) clamp(24px,4vw,48px);padding-bottom:clamp(56px,8vw,96px)}
+  .card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:start}
+  .card .imglink{background:var(--wash)}
+  .card img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(.15)}
+  .card .desc{aspect-ratio:auto;min-height:100%}
+  .card h3{margin:0;font-size:23px;line-height:1.28}
+  .card p.dek{margin:8px 0 0;font-size:16px;line-height:1.6;color:var(--mute)}
+
+  /* how we publish */
+  .how{background:var(--wash);padding:clamp(56px,8vw,96px) 0}
+  .how .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-bottom:clamp(32px,5vw,56px)}
+  h2.big{margin:0;font-size:clamp(30px,4vw,46px);line-height:1.15;letter-spacing:-.005em}
+  .how .intro p{margin:0;color:var(--body)}
+  .modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule)}
+  .mode{padding:24px 24px 8px 0}
+  .mode+.mode{padding-left:24px;border-left:1px solid var(--rule)}
+  .mode h3{margin:0 0 8px;font-size:21px}
+  .mode p{margin:0;font-size:16px;line-height:1.65;color:var(--body)}
+  .example{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:center;margin:clamp(40px,6vw,64px) 0 0;background:var(--paper);padding:clamp(16px,3vw,28px)}
+  .example figcaption{font-size:15px;line-height:1.7;color:var(--mute)}
+  .example .label{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#6E7A58;margin-bottom:6px}
+  .example .d{display:block;color:var(--ink);font-size:16px;margin-bottom:12px}
+  .example .note{display:block;margin-top:14px;padding-top:12px;border-top:1px solid var(--rule);font-size:14px}
+  body.listen .example .ph{display:none}
+  body.listen .example{grid-template-columns:minmax(0,1fr)}
+
+  /* braille */
+  .braille{padding:clamp(56px,8vw,96px) 0;border-bottom:1px solid var(--rule)}
+  .braille .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
+  .braille p{margin:16px 0 0;color:var(--body)}
+  .field label{display:block;font-size:14px;font-weight:700;margin-bottom:8px}
+  .field input{width:100%;font:inherit;font-size:22px;padding:12px 14px;border:1px solid var(--mute);background:var(--paper);color:var(--ink);border-radius:0}
+  .field input:focus{outline:2px solid var(--blue);outline-offset:2px}
+  .cells{display:flex;flex-wrap:wrap;gap:18px 26px;min-height:76px;margin-top:22px;padding:18px;background:var(--straw)}
+  .cell{display:grid;grid-template-columns:repeat(2,14px);grid-template-rows:repeat(3,14px);grid-auto-flow:column;gap:6px}
+  .cell i{display:block;border-radius:50%;border:1px solid #C9C2AE}
+  .cell i.on{background:var(--ink);border-color:var(--ink)}
+  .cell.sp{width:20px}
+  .bline{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-size:15px;color:var(--mute)}
+  .bline code{font-family:inherit;font-size:24px;letter-spacing:.08em;color:var(--ink)}
+  .small{font-size:14px;color:var(--mute);margin-top:12px}
+
+  /* work with us */
+  .work{padding:clamp(56px,8vw,96px) 0}
+  .work .intro{max-width:40em;margin-bottom:clamp(32px,5vw,48px)}
+  .work .intro p{color:var(--body);margin:18px 0 0}
+  .offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,24px);list-style:none;margin:0;padding:0}
+  .offers li{padding:24px;background:var(--straw)}
+  .offers li:nth-child(2){background:var(--sage)}
+  .offers li:nth-child(3){background:var(--lilac)}
+  .offers h3{margin:0 0 10px;font-size:21px;line-height:1.3}
+  .offers p{margin:0;font-size:16px;line-height:1.65;color:var(--body)}
+  .cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:clamp(28px,4vw,40px)}
+  .btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:14px 22px;font-size:16px}
+  .btn:hover{background:var(--blue)}
+  .cta > span{font-size:15px;color:var(--mute)}
+
+  /* team */
+  .team{padding:0 0 clamp(56px,8vw,96px)}
+  .people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
+  .person{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:start}
+  .person img{width:120px;height:150px;object-fit:cover;object-position:50% 20%;filter:grayscale(1)}
+  .person h3{margin:0;font-size:24px}
+  .person .role{margin:2px 0 8px;font-size:15px;color:var(--blue)}
+  .person p{margin:0;font-size:16px;line-height:1.6;color:var(--body)}
+  .about-link{margin-top:28px}
+
+  /* footer */
+  footer{background:var(--ink);color:#E6EBEF;padding:clamp(48px,7vw,72px) 0}
+  footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:32px;align-items:end}
+  footer .close{margin:0 0 24px;font-family:var(--head);font-style:italic;font-size:clamp(22px,2.6vw,28px);line-height:1.45;color:#FDFDFD}
+  html[lang="zh-CN"] footer .close{font-family:var(--sc);font-style:normal}
+  footer p{margin:0;font-size:15px;line-height:1.9;color:#C9D2D9}
+  footer a{color:#FDFDFD;text-underline-offset:5px}
+  .qr{text-align:center;font-size:13px;color:#C9D2D9}
+  .qr img{width:112px;height:112px;background:#fff;padding:6px;margin:0 auto 10px}
+
+  @media (max-width:960px){ nav{display:none} }
+  @media (max-width:860px){
+    .mast .lede,.how .intro,.lead,.example,.braille .cols{grid-template-columns:minmax(0,1fr)}
+    .grid,.people{grid-template-columns:minmax(0,1fr)}
+    .modes,.offers{grid-template-columns:minmax(0,1fr)}
+    .mode,.mode+.mode{padding:20px 0;border-left:0}
+    .mode+.mode{border-top:1px solid var(--rule)}
+    footer .wrap{grid-template-columns:minmax(0,1fr);align-items:start}
+    .qr{text-align:left}.qr img{margin:0 0 10px}
+  }
+  @media (max-width:600px){
+    .brand span{font-size:15px}
+    .brand img{width:34px;height:34px}
+    .tog{padding:8px 10px;font-size:13px}
+    .card{grid-template-columns:110px minmax(0,1fr);gap:16px}
+    .card h3{font-size:20px}
+    .card .audio{margin-left:-126px}
+    .person{grid-template-columns:96px minmax(0,1fr)}
+    .person img{width:96px;height:120px}
+  }
+  @media (max-width:380px){ .brand span .en, .brand span{display:none} }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/logo-lockup.png" alt="Duchamp Journal 笃象"><span>Duchamp Journal<b>笃象</b></span></a>
+    <div class="bar">
+      <nav aria-label="Sections"><ul>
+        <li><a href="#articles"><span class="en">Articles</span><span class="zh">文章</span></a></li>
+        <li><a href="#how"><span class="en">How we publish</span><span class="zh">我们怎么做</span></a></li>
+        <li><a href="#braille"><span class="en">Braille</span><span class="zh">盲文</span></a></li>
+        <li><a href="#work"><span class="en">Work with us</span><span class="zh">合作</span></a></li>
+      </ul></nav>
+      <div class="tools">
+        <button class="tog" id="listenBtn" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="en">Listen mode</span><span class="zh">听读模式</span></button>
+        <button class="tog" id="langBtn" type="button" lang="zh-CN"><span class="en" lang="zh-CN">中文</span><span class="zh" lang="en">English</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="banner" role="status"><div class="wrap"><span class="en">Listen mode is on: every photo is replaced by the description a listener would hear.</span><span class="zh">听读模式已开启：每张图片都换成了听的人会听到的图像描述。</span></div></div>
+</header>
+
+<main>
+  <section class="mast">
+    <div class="wrap">
+      <h1><span class="en">Science, explained by asking <em>why it matters.</em></span><span class="zh">科学，从<em>“为什么重要”</em>讲起。</span></h1>
+      <div class="lede">
+        <p><span class="en">Duchamp Journal is a non-profit science journal started by high-school students in Guangzhou and New York. We write about biology, biomedical science and engineering for every reader, including readers who listen rather than look. Every piece comes out in Chinese and English, as text and as audio.</span><span class="zh">笃象（Duchamp Journal）是一份由广州和纽约的高中生发起的公益科普刊物。我们写生物、生物医学与工程，写给每一位读者，也写给用耳朵而不是用眼睛读文章的人。每一篇都同时以中文和英文、文字和音频发布。</span></p>
+        <ul class="facts">
+          <li><strong><span class="en">Bilingual</span><span class="zh">中英双语</span></strong><span class="en">Chinese and English, published side by side</span><span class="zh">中文和英文版本同时发布</span></li>
+          <li><strong><span class="en">Accessible by design</span><span class="zh">为无障碍而设计</span></strong><span class="en">Every heading, image description and caption is real text, so it can be read aloud</span><span class="zh">每个标题、图像描述和图注都是真实文字，可以被朗读出来</span></li>
+          <li><strong><span class="en">Student-run</span><span class="zh">学生创办</span></strong><span class="en">Founded and edited by two high-school students, one in each city</span><span class="zh">由两位高中生创办并担任主编，两座城市各一位</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="articles-h">
+    <div class="wrap">
+      <div class="sh"><h2 id="articles-h"><span class="en">Latest</span><span class="zh">最新</span></h2><span><span class="en">English editions of our WeChat articles</span><span class="zh">公众号文章的英文版</span></span></div>
+
+      <article class="lead story">
+        <a class="imglink ph" href="optogenetics.html" tabindex="-1" aria-hidden="true">
+          <img src="assets/archive/optogenetics.jpg" alt="">
+          <span class="desc"><b><span class="en">Image description</span><span class="zh">图像描述</span></b><span class="en">A close-up of a brown eye in darkness. A band of light falls across the upper lid and the iris, leaving half of the iris in shadow.</span><span class="zh">黑暗中一只棕色眼睛的特写：一道光落在上眼睑和虹膜上，虹膜一半亮、一半在阴影里。</span></span>
+        </a>
+        <div>
+          <p class="kick"><span class="en">The 2026 Nobel Prize in Medicine</span><span class="zh">2026 诺贝尔生理学或医学奖</span></p>
+          <a class="tlink" href="optogenetics.html"><h3 class="t"><span class="en">The truth about optogenetics: how close is a Nobel-winning technology to restoring sight?</span><span class="zh">光遗传学的真相：诺奖技术，距离复明还有多远？</span></h3></a>
+          <p class="dek"><span class="en">A light-sensing protein from pond algae won three scientists the Nobel Prize. Doctors are now testing it in people with retinitis pigmentosa. The early results are real, but small, and we explain what they mean, from the algae to the clinic.</span><span class="zh">一种来自池塘藻类的感光蛋白，让三位科学家获得了诺贝尔奖。如今，医生正在视网膜色素变性患者身上测试这项技术。早期效果真实存在，但十分有限。我们从藻类一直讲到诊室。</span></p>
+          <div class="acts"><a class="more" href="optogenetics.html"><span class="en">Read the article</span><span class="zh">阅读全文（英文版）</span></a><button class="say" type="button" aria-pressed="false"></button></div>
+          <div class="audio" data-src="assets/audio/optogenetics.mp3"></div>
+        </div>
+      </article>
+
+      <div class="sh"><h2><span class="en">Earlier</span><span class="zh">往期</span></h2><span><span class="en">Newest first</span><span class="zh">由新到旧</span></span></div>
+      <div class="grid">
+        <article class="card story">
+          <a class="imglink ph" href="vermeij.html" tabindex="-1" aria-hidden="true">
+            <img src="assets/archive/vermeij.jpg" alt="">
+            <span class="desc"><b><span class="en">Image description</span><span class="zh">图像描述</span></b><span class="en">Geerat Vermeij, smiling, holds a large pale seashell in both hands, in front of shelves of specimen drawers.</span><span class="zh">吉拉特·维尔迈伊面带笑容，双手捧着一只浅色的大海螺壳，身后是一排排标本柜。</span></span>
+          </a>
+          <div>
+            <p class="kick"><span class="en">World Sight Day · October 2026</span><span class="zh">世界视觉日 · 2026 年 10 月</span></p>
+            <a class="tlink" href="vermeij.html"><h3 class="t"><span class="en">Exploring the shape of life: Geerat Vermeij</span><span class="zh">探索生命的形状：吉拉特·维尔迈伊</span></h3></a>
+            <p class="dek"><span class="en">A blind scientist who reads the history of evolution in seashells. The palm knows what the eye misses.</span><span class="zh">一位从贝壳里读出进化史的盲人科学家。手掌能摸到眼睛错过的东西。</span></p>
+            <div class="acts"><button class="say" type="button" aria-pressed="false"></button></div>
+            <div class="audio" data-src="assets/audio/vermeij.mp3"></div>
+          </div>
+        </article>
+        <article class="card story">
+          <a class="imglink ph" href="helen-keller.html" tabindex="-1" aria-hidden="true">
+            <img src="assets/archive/helen-keller.jpg" alt="">
+            <span class="desc"><b><span class="en">Image description</span><span class="zh">图像描述</span></b><span class="en">A black-and-white photograph: Helen Keller sits with a large open book in her lap while Anne Sullivan stands behind her, one hand on the page.</span><span class="zh">一张黑白合影：海伦·凯勒坐着，膝上摊开一本大书；安妮·莎莉文站在她身后，一只手扶着书页。</span></span>
+          </a>
+          <div>
+            <p class="kick"><span class="en">World Sight Day · October 2026</span><span class="zh">世界视觉日 · 2026 年 10 月</span></p>
+            <a class="tlink" href="helen-keller.html"><h3 class="t"><span class="en">The woman who taught the world to see</span><span class="zh">她看不见世界，却让世界看见了光</span></h3></a>
+            <p class="dek"><span class="en">Helen Keller’s eyes were not healed. What changed was the connection.</span><span class="zh">海伦·凯勒的双眼没有复明，真正改变的，是连接。</span></p>
+            <div class="acts"><button class="say" type="button" aria-pressed="false"></button></div>
+            <div class="audio" data-src="assets/audio/helen-keller.mp3"></div>
+          </div>
+        </article>
+        <article class="card story">
+          <a class="imglink ph" href="seeing-without-the-eye.html" tabindex="-1" aria-hidden="true">
+            <img src="assets/archive/seeing.jpg" alt="">
+            <span class="desc"><b><span class="en">Image description</span><span class="zh">图像描述</span></b><span class="en">A black-and-white photograph of John Hull, a bearded man in a raincoat, standing on a university street with a clock tower behind him.</span><span class="zh">一张黑白照片：留着胡子、穿着风衣的约翰·赫尔站在大学的街道上，身后是一座钟楼。</span></span>
+          </a>
+          <div>
+            <p class="kick"><span class="en">Issue 1 · Literature and art</span><span class="zh">第一期 · 文学与艺术</span></p>
+            <a class="tlink" href="seeing-without-the-eye.html"><h3 class="t"><span class="en">Seeing without the eye</span><span class="zh">不以目相见</span></h3></a>
+            <p class="dek"><span class="en">A journal named after an artist who distrusted the eye, and the people who make art with the whole body and mind.</span><span class="zh">一份以“反对只服务于眼睛的艺术”的艺术家命名的刊物，以及那些用整个身体和心灵创作的人。</span></p>
+            <div class="acts"><button class="say" type="button" aria-pressed="false"></button></div>
+            <div class="audio" data-src="assets/audio/seeing-without-the-eye.mp3"></div>
+          </div>
+        </article>
+        <article class="card story">
+          <a class="imglink ph" href="no-001.html" tabindex="-1" aria-hidden="true">
+            <img src="assets/archive/no-001.jpg" alt="">
+            <span class="desc"><b><span class="en">Image description</span><span class="zh">图像描述</span></b><span class="en">A photograph of a diseased retina: an orange-red disc crossed by fine blood vessels, with small dark spots of bleeding.</span><span class="zh">一张病变视网膜的照片：橙红色的眼底上布满细细的血管，还有几处深色的小出血点。</span></span>
+          </a>
+          <div>
+            <p class="kick"><span class="en">No. 001 · AI and medical imaging</span><span class="zh">001 · 人工智能与医学影像</span></p>
+            <a class="tlink" href="no-001.html"><h3 class="t"><span class="en">When a computer looks into your eye</span><span class="zh">当电脑“看进”你的眼睛</span></h3></a>
+            <p class="dek"><span class="en">One photograph of the retina: ten weeks of waiting, or ten minutes.</span><span class="zh">一张眼底照片：要么等十周，要么十分钟。</span></p>
+            <div class="acts"><button class="say" type="button" aria-pressed="false"></button></div>
+            <div class="audio" data-src="assets/audio/no-001.mp3"></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="intro">
+        <h2 id="how-h" class="big"><span class="en">Written to be read, and to be heard.</span><span class="zh">写给读的人，也写给听的人。</span></h2>
+        <p><span class="en">We publish on WeChat, the app most people in China use every day. Its built-in Listen feature reads an article aloud from the first line to the last, but it skips anything that is only a picture. So we build every article to work for a listener first: <span class="u">nothing that matters is locked inside an image.</span> Try <b>Listen mode</b> at the top of this page to see what that means.</span><span class="zh">我们在微信公众号上发表文章。公众号自带的“听全文”会把文章从头读到尾，但会跳过只存在于图片里的内容。所以我们写每一篇文章，都先照顾用耳朵读的人：<span class="u">重要的内容，绝不只放在图片里。</span>可以点一下页面顶部的<b>听读模式</b>，体验一下。</span></p>
+      </div>
+      <div class="modes">
+        <div class="mode"><h3><span class="en">Text</span><span class="zh">文字</span></h3><p><span class="en">Chinese and English editions of every piece, with the question in the headline and the jargon explained in plain words.</span><span class="zh">每一篇都有中英文版本，标题就是问题，术语都用大白话解释。</span></p></div>
+        <div class="mode"><h3><span class="en">Audio</span><span class="zh">音频</span></h3><p><span class="en">Headings, captions and image descriptions are real text, so the whole article can be heard, start to finish, without gaps.</span><span class="zh">标题、图注和图像描述都是真实文字，整篇文章可以从头听到尾，中间没有空白。</span></p></div>
+        <div class="mode"><h3><span class="en">Braille</span><span class="zh">盲文</span></h3><p><span class="en">A braille edition, proofread by volunteers, for readers who read with their hands.</span><span class="zh">由志愿者校对的盲文版，给用手指阅读的读者。</span></p></div>
+      </div>
+      <figure class="example">
+        <div class="ph"><img src="assets/archive/paper-cup.jpg" alt=""></div>
+        <figcaption>
+          <span class="label"><span class="en">Image description</span><span class="zh">图像描述</span></span>
+          <span class="d"><span class="en">A homemade paper-cup telephone: two white paper cups lie on their sides, joined by a thin red-and-white string. The string runs through the bottom of each cup and is tied to a paperclip that holds it in place.</span><span class="zh">一部自制的纸杯电话：两只白色纸杯侧躺在桌上，由一根红白相间的细绳连在一起。绳子从每只杯底穿过，末端系着一枚回形针，把绳子卡住。</span></span>
+          <span class="en">A paper-cup telephone, from our article on optogenetics.</span><span class="zh">纸杯电话，出自我们关于光遗传学的文章。</span>
+          <span class="note"><span class="en">Every image we publish carries a description like this one, placed before the caption, so a listener hears what is in the picture before our commentary on it.</span><span class="zh">我们发表的每一张图片都配有这样的描述，放在图注之前，让听的人先知道图里有什么，再听我们的解读。</span></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="braille" class="braille" aria-labelledby="braille-h">
+    <div class="wrap cols">
+      <div>
+        <h2 id="braille-h" class="big"><span class="en">Your name in braille.</span><span class="zh">把你的名字，写成盲文。</span></h2>
+        <p><span class="en">Braille is read by touch. Each letter is a small cell of up to six raised dots, felt with a fingertip. Type a name and watch it appear.</span><span class="zh">盲文靠指尖触摸来读。每个字母是一个最多有六个凸点的小方格。输入一个名字，看看它的样子（中文名请用拼音）。</span></p>
+      </div>
+      <div>
+        <div class="field">
+          <label for="bIn"><span class="en">Type a name</span><span class="zh">输入名字（拼音）</span></label>
+          <input id="bIn" type="text" maxlength="24" autocomplete="off" spellcheck="false" value="Duchamp">
+        </div>
+        <div class="cells" id="bCells" aria-hidden="true"></div>
+        <div class="bline"><code id="bText" lang="und"></code><button class="say" id="bCopy" type="button"><span class="en">Copy braille</span><span class="zh">复制盲文</span></button><span id="bMsg" role="status"></span></div>
+        <p class="small"><span class="en">Letter-by-letter (grade 1) English braille. Dark dots are raised.</span><span class="zh">这是逐字母的一级英文盲文，深色圆点表示凸起。</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="intro">
+        <h2 id="work-h" class="big"><span class="en">Make the next issue with us.</span><span class="zh">和我们一起，做下一期。</span></h2>
+        <p><span class="en">We are looking for partners who share our belief that science should reach everyone, including people who cannot see the page. You do not need to be a scientist to work with us. You need to be curious, and willing to ask why something matters.</span><span class="zh">我们在寻找同样相信“科学应该抵达每一个人”的伙伴，包括看不见纸面的人。和我们合作，不需要是科学家，只需要好奇，并且愿意追问一件事为什么重要。</span></p>
+      </div>
+      <ul class="offers">
+        <li><h3><span class="en">Student contributors</span><span class="zh">学生投稿与参与</span></h3><p><span class="en">Students write, translate, record the audio edition or proofread the braille edition alongside our editors, and are credited by name.</span><span class="zh">学生可以和我们的编辑一起写作、翻译、录制音频版或校对盲文版，并以本名署名。</span></p></li>
+        <li><h3><span class="en">Workshops on accessible science writing</span><span class="zh">无障碍科普写作工作坊</span></h3><p><span class="en">We can teach what we practise: explaining research in plain words, and writing image descriptions and audio-first articles.</span><span class="zh">我们可以教我们正在做的事：用大白话解释研究，写图像描述，写先照顾听众的文章。</span></p></li>
+        <li><h3><span class="en">Articles for discussion</span><span class="zh">可供讨论的文章</span></h3><p><span class="en">Our bilingual pieces are short and built around one question, which makes them easy to read and discuss in a class.</span><span class="zh">我们的双语文章篇幅不长，每篇围绕一个问题，很适合在课堂上阅读和讨论。</span></p></li>
+      </ul>
+      <div class="cta">
+        <a class="btn" href="mailto:duchampjournal@gmail.com?subject=Working%20with%20Duchamp%20Journal"><span class="en">Email us about a partnership</span><span class="zh">写邮件和我们谈合作</span></a>
+        <span>duchampjournal@gmail.com</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="team" aria-labelledby="team-h">
+    <div class="wrap">
+      <div class="sh"><h2 id="team-h"><span class="en">Who we are</span><span class="zh">我们是谁</span></h2><span><span class="en">Two cities, one journal</span><span class="zh">两座城市，一份刊物</span></span></div>
+      <div class="people">
+        <div class="person">
+          <div class="ph"><img src="assets/founder-cathy.jpg" alt=""><span class="desc"><span class="en">Cathy, in a denim jacket, stands at a high lookout with a wide city spread out below her.</span><span class="zh">Cathy 穿着牛仔外套，站在高处的观景台上，身后是一大片城市。</span></span></div>
+          <div><h3>Cathy</h3><p class="role"><span class="en">Founder and editor-in-chief · Guangzhou</span><span class="zh">创始人、主编 · 广州</span></p><p><span class="en">Commissioning, Chinese and English editions, web design, and our work with blind and low-vision communities.</span><span class="zh">负责选题、中英文写作、网页设计，以及与视障社群的合作。</span></p></div>
+        </div>
+        <div class="person">
+          <div class="ph"><img src="assets/founder-rose.jpg" alt=""><span class="desc"><span class="en">Rose, in a grey hoodie, smiles on a lawn with trees and a brick building behind her.</span><span class="zh">Rose 穿着灰色连帽衫，站在草坪上微笑，身后是树和一栋红砖楼。</span></span></div>
+          <div><h3>Rose</h3><p class="role"><span class="en">Founder and editor-in-chief · New York</span><span class="zh">创始人、主编 · 纽约</span></p><p><span class="en">Chinese and English editions, audio production, and communication.</span><span class="zh">负责中英文写作、音频制作和对外沟通。</span></p></div>
+        </div>
+      </div>
+      <p class="about-link"><a class="more" href="about.html"><span class="en">Read why we are called Duchamp, and what the elephant in our logo means</span><span class="zh">读一读我们为什么叫“笃象”，以及刊标里那头大象的含义（英文版）</span></a></p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <p class="close"><span class="en">One article, one invitation: not how it works, but why it matters.</span><span class="zh">一篇文章分享，一场真诚探讨的邀请。</span></p>
+      <p><span class="en">Duchamp Journal 笃象 · Guangzhou and New York</span><span class="zh">笃象 Duchamp Journal · 广州与纽约</span></p>
+      <p><span class="en">A non-profit journal founded by high-school students</span><span class="zh">由高中生发起的公益科普刊物</span></p>
+      <p><a href="mailto:duchampjournal@gmail.com">duchampjournal@gmail.com</a></p>
+      <p><span class="en">Our full website is on its way. Until then, this page collects our English editions.</span><span class="zh">我们的完整网站正在建设中。在此之前，这里收录我们文章的英文版。</span></p>
+    </div>
+    <div class="qr">
+      <div class="ph"><img src="assets/wechat-qr.png" alt="QR code for the Duchamp Journal WeChat account"><span class="desc"><span class="en">QR code for our WeChat account.</span><span class="zh">笃象公众号二维码。</span></span></div>
+      <span class="en">Scan in WeChat to follow</span><span class="zh">微信扫码关注</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, body=document.body;
+  var store={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+  var zh=function(){return root.lang==='zh-CN'};
+  var T={en:{listen:'Listen',stop:'Stop',copied:'Copied',title:'Duchamp Journal 笃象 · English archive'},
+         zh:{listen:'朗读',stop:'停止',copied:'已复制',title:'笃象 Duchamp Journal · 英文版文章合集'}};
+  var t=function(k){return T[zh()?'zh':'en'][k]};
+
+  /* language */
+  var langBtn=document.getElementById('langBtn');
+  function setLang(l){root.lang=l; document.title=t('title'); store.set('dj-lang',l); stopSpeech(); paintSay(); renderBraille();}
+  langBtn.addEventListener('click',function(){setLang(zh()?'en':'zh-CN')});
+
+  /* listen mode */
+  var listenBtn=document.getElementById('listenBtn');
+  function setListen(on){body.classList.toggle('listen',on); listenBtn.setAttribute('aria-pressed',on?'true':'false'); store.set('dj-listen',on?'1':'0');}
+  listenBtn.addEventListener('click',function(){setListen(!body.classList.contains('listen'))});
+
+  /* read aloud */
+  var synth=window.speechSynthesis, playing=null;
+  if(!synth||typeof SpeechSynthesisUtterance==='undefined'){root.classList.add('no-tts')}
+  var icon='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1.2v9.6L10.5 6z"/></svg>';
+  var stopIcon='<svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="2" width="8" height="8"/></svg>';
+  var sayBtns=[].slice.call(document.querySelectorAll('.story .say'));
+  function visibleText(el){var c=el.querySelector(zh()?'.zh':'.en'); return c?c.textContent.trim():''}
+  function paintSay(){sayBtns.forEach(function(b){var on=b===playing; var title=visibleText(b.closest('.story').querySelector('.t'));
+    b.innerHTML=(on?stopIcon:icon)+'<span>'+(on?t('stop'):t('listen'))+'</span>';
+    b.setAttribute('aria-pressed',on?'true':'false'); b.setAttribute('aria-label',(on?t('stop'):t('listen'))+': '+title);});}
+  function stopSpeech(){if(synth){synth.cancel()} playing=null;}
+  function pickVoice(lang){if(!synth)return null; var v=synth.getVoices(); var p=lang.slice(0,2);
+    return v.filter(function(x){return x.lang&&x.lang.replace('_','-').indexOf(lang)===0})[0]||v.filter(function(x){return x.lang&&x.lang.indexOf(p)===0})[0]||null;}
+  sayBtns.forEach(function(b){b.addEventListener('click',function(){
+    if(playing===b){stopSpeech(); paintSay(); return;}
+    stopSpeech(); var s=b.closest('.story');
+    var text=[visibleText(s.querySelector('.t')),visibleText(s.querySelector('.dek'))].join(zh()?'。':'. ');
+    var u=new SpeechSynthesisUtterance(text); u.lang=zh()?'zh-CN':'en-US'; var v=pickVoice(u.lang); if(v)u.voice=v; u.rate=zh()?1:0.97;
+    u.onend=u.onerror=function(){if(playing===b){playing=null; paintSay();}};
+    playing=b; paintSay(); synth.speak(u);
+  })});
+  if(synth&&synth.addEventListener){synth.addEventListener('voiceschanged',function(){})}
+
+  /* recorded audio editions: a real player replaces the short read-aloud button */
+  var players=[];
+  [].slice.call(document.querySelectorAll('.audio[data-src]')).forEach(function(box){
+    var story=box.closest('.story'); story.classList.add('has-audio');
+    var title=visibleText(story.querySelector('.t'));
+    box.innerHTML='<p class="al"><span class="en">Listen to the full article</span><span class="zh">收听全文（英文朗读）</span><span class="len"></span></p>'+
+      '<audio controls preload="metadata" src="'+box.getAttribute('data-src')+'"></audio>'+
+      '<p class="cr"><span class="en">English audio edition · AI voice generated with ElevenLabs</span><span class="zh">英文音频版 · 由 ElevenLabs 生成的 AI 语音</span></p>';
+    var a=box.querySelector('audio'); a.setAttribute('aria-label','Audio: '+title); players.push(a);
+    a.addEventListener('loadedmetadata',function(){ if(isFinite(a.duration)){var m=Math.max(1,Math.round(a.duration/60)); box.querySelector('.len').innerHTML='<span class="en"> · '+m+' min</span><span class="zh"> · '+m+' 分钟</span>';}});
+    a.addEventListener('play',function(){ stopSpeech(); paintSay(); players.forEach(function(p){if(p!==a)p.pause()}); });
+  });
+  sayBtns.forEach(function(b){b.addEventListener('click',function(){players.forEach(function(p){p.pause()})})});
+
+  /* braille */
+  var CELLS={a:[1],b:[1,2],c:[1,4],d:[1,4,5],e:[1,5],f:[1,2,4],g:[1,2,4,5],h:[1,2,5],i:[2,4],j:[2,4,5],k:[1,3],l:[1,2,3],m:[1,3,4],n:[1,3,4,5],o:[1,3,5],p:[1,2,3,4],q:[1,2,3,4,5],r:[1,2,3,5],s:[2,3,4],t:[2,3,4,5],u:[1,3,6],v:[1,2,3,6],w:[2,4,5,6],x:[1,3,4,6],y:[1,3,4,5,6],z:[1,3,5,6]};
+  var DIG='jabcdefghi', NUM=[3,4,5,6];
+  var bIn=document.getElementById('bIn'), bCells=document.getElementById('bCells'), bText=document.getElementById('bText'), bMsg=document.getElementById('bMsg');
+  function toCells(str){var out=[], inNum=false;
+    str.toLowerCase().split('').forEach(function(ch){
+      if(/[0-9]/.test(ch)){ if(!inNum){out.push(NUM); inNum=true;} out.push(CELLS[DIG[+ch]]); return; }
+      inNum=false;
+      if(CELLS[ch]) out.push(CELLS[ch]); else if(ch===' ') out.push(null);
+    }); return out;}
+  function renderBraille(){
+    var cells=toCells(bIn.value), html='', uni='';
+    cells.forEach(function(c){
+      if(c===null){html+='<span class="cell sp"></span>'; uni+='⠀'; return;}
+      var code=0x2800; c.forEach(function(d){code+=1<<(d-1)});
+      uni+=String.fromCharCode(code);
+      html+='<span class="cell">'; for(var d=1;d<=6;d++){html+='<i'+(c.indexOf(d)>-1?' class="on"':'')+'></i>'} html+='</span>';
+    });
+    bCells.innerHTML=html; bText.textContent=uni; bMsg.textContent='';
+    bText.setAttribute('aria-label',(zh()?'盲文：':'Braille: ')+bIn.value);
+  }
+  bIn.addEventListener('input',renderBraille);
+  document.getElementById('bCopy').addEventListener('click',function(){
+    var s=bText.textContent; if(!s)return;
+    var done=function(){bMsg.textContent=t('copied')};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(done,function(){})}
+  });
+
+  /* restore choices */
+  var savedLang=store.get('dj-lang'); if(savedLang==='zh-CN'||savedLang==='en'){root.lang=savedLang; document.title=t('title');}
+  if(store.get('dj-listen')==='1') setListen(true);
+  paintSay(); renderBraille();
+})();
+</script>
+</body>
+</html>
