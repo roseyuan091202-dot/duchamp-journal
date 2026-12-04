@@ -1,0 +1,51 @@
+Duchamp Journal. Number zero zero one. AI eye scan.
+
+When a Computer Looks Into Your Eye.
+
+One retinal photograph: ten weeks of waiting, or ten minutes.
+
+Imagine you have diabetes, and you live somewhere with only a handful of eye doctors for millions of people. A tiny problem is quietly starting at the back of your eye — the kind that, if caught early, is easy to treat, but if missed, can slowly take your sight. In some clinics, getting your eye photos reviewed by a specialist could take up to ten weeks. By then, it may be too late.
+
+Now imagine the same photo gets an answer in under ten minutes. That is what artificial intelligence is starting to do with medical scans, and it is one of the quietest, most human uses of the technology we hear so much about.
+
+Part one. What is actually happening.
+
+Image description: A pale green consulting room: a white fundus camera stands on the examination table, and the monitor beside it shows four views of the same eye — one orange-red colour photograph at top left, three greyscale renderings around it. A hand in a white sleeve points a stylus at the colour image. A brown glass bottle, cotton balls, a keyboard and a phone sit on the desk.
+
+The retina is the only place in the body where blood vessels can be seen directly.
+
+Doctors have long photographed the retina to look for disease. One of the most common threats is diabetic retinopathy, where high blood sugar slowly damages the eye's tiny blood vessels. Researchers showed a program hundreds of thousands of retinal photos until it learned the warning signs on its own.
+
+Image description: Two circular retinal photographs side by side. The left one, labelled "A. Healthy", is orange-pink with vessels fanning evenly out of the bright yellow optic disc at its right and a dark macula at the centre. The right one, labelled "B. Diseased", is yellower and speckled with pale blotches; a white arrow points to several of them, annotated "Hemorrhages".
+
+This is the difference the model learns: two photographs that look alike apart from a few small bleeds.
+
+It is not magic, and it is not a robot doctor. Think of it as an extremely well-practised pattern-spotter — it has seen more retinas in training than any doctor sees in a lifetime.
+
+Part two. Why we should care.
+
+The point is not that machines are smarter than doctors. The point is reach. A diabetes clinic might serve thousands of patients with no ophthalmologist on site; an AI system — sometimes running on nothing more than a smartphone camera — can offer a first look right there. Fewer people fall through the cracks.
+
+And the eye may say more than the eye. Recent work estimates a retinal biological age from the same photograph and uses it to flag low bone density — a scan taken for the eyes, quietly screening for something else.
+
+Image description: A pale blue flow diagram. Top left, a photograph of a masked clinician at a slit lamp examining a patient. Arrows lead right to two circular retinal images: "Old retina", marked "retinal biological age: accelerated", and "Young retina", marked "normal". Both feed down into a middle band headed "Opportunistic bone mineral density and fracture risk assessment", flanked by greyscale images of bone trabeculae: on the left, a magnified circle labelled "low bone mineral density detected" leading to a red arrow, "high osteoporosis risk"; on the right, a shield icon labelled "normal bone mineral density detected" leading to a green arrow, "low osteoporosis risk". A grey-blue arrow along the bottom reads "future risk alignment" and points to "FRAX fracture risk scores".
+
+One retinal photograph, read for the age of a skeleton.
+
+A comparison, drawn as two bars to the same scale. Specialist review: up to ten weeks. AI first look: under ten minutes. Seventy days of waiting against one afternoon.
+
+Part three. The honest part.
+
+When one of these systems was tested in real clinics in Thailand, it worked beautifully in the lab and then stumbled in the real world. Poor lighting, imperfect photos and slow internet meant the AI sometimes rejected images a human would have accepted, sending patients home without an answer.
+
+A powerful assistant, not a replacement. The difficult calls belong with the people who trained for them.
+
+A computer can now look into an eye and see trouble coming; the harder, more human question is how we make sure that gift reaches the people who need it most.
+
+Join the conversation. If a machine reads your results first, who would you want to tell you what they mean? Where you live, which diagnosis is the hardest one to wait for?
+
+Leave your answer in the comments — we read every one, and print a few in the next issue.
+
+An article shared, an invitation to an honest conversation. Duchamp Journal: a bilingual journal, with Chinese and English editions. An independent science publication started by high-school students in Guangzhou and New York. The full list of sources is in the written article.
+
+This audio edition was read by an AI voice.

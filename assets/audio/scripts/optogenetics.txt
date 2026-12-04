@@ -1,0 +1,111 @@
+Duchamp Journal. The 2026 Nobel Prize in Medicine.
+
+The truth about optogenetics. How close is a Nobel-winning technology to restoring sight?
+
+In brief.
+
+A light-sensing protein from pond algae won three scientists the 2026 Nobel Prize in Medicine. Doctors are now testing it to give back some sight to people with retinitis pigmentosa, or RP. Early results are real but small: most people regain the ability to sense light or find objects, not to read. No such treatment is approved yet. If you still have useful sight, there's advice just for you near the end.
+
+Two voices.
+
+"Waiting to go blind is unbearably painful."
+
+One person with RP in China wrote this. After years of going from hospital to hospital, he kept hearing the same thing: there is no treatment, and anyone who offers one is a fraud.
+
+Molly Burke, a YouTuber who also has RP, sees it differently. She has described her happiness not as something won by overcoming blindness, but as something lived with it.
+
+Both are true. Some people are still waiting for a cure. Others have stopped waiting, and live full lives anyway. Whichever you are, you deserve the truth behind the headlines.
+
+Where things stand, as of mid-November 2026. Approved for sale: none. Under FDA review: one, M C O zero-ten, with a decision expected in the first half of 2027. Early results: real, but not a cure.
+
+Part one. A creature with no eyes swims toward light.
+
+Put a drop of pond water under a microscope, and you may find Chlamydomonas, a single green cell. At its front are two thin, whip-like flagella. It has no eyes. Yet when light shines from one side, it swims toward it.
+
+Image description: A diagram of how a single-celled alga with no eyes finds light. It shows the cell itself, with two thin, whip-like flagella at the top that it uses to swim and a small red "eye spot." Beside it is a dish of these algae with a glowing bulb on one side; the green algae have all gathered on the side nearest the light.
+
+In the 1980s, scientists found that the alga needs a molecule related to vitamin A to find light, the same molecule our own eyes use. Something in the alga had to work like a tiny "eye." In Germany, Peter Hegemann spent years looking for it.
+
+In the early 2000s, Hegemann and Georg Nagel found it: a protein on the surface of the alga that works like a gate. When light touches the gate, the gate opens, and the cell switches on. In the dark, it stays shut.
+
+At Stanford, Karl Deisseroth was a scientist and also a psychiatrist. Among his patients were people with depression, yet no one could say which brain cells were behind it. To find out, you'd need to switch on one kind of cell and see what happens. But brain cells are packed so tightly that a drug or an electric jolt switches on all the cells around it at once. In 2005, his team tried the algae's light gate and put it into nerve cells. When they shone a light, only the chosen cells fired.
+
+Image description: A two-step diagram of how scientists use a beam of light to switch on only a chosen group of cells in a mouse's brain. Step one: a needle injects the instructions for the algae's light gate into the mouse's brain. Step two: a thin light cable attached to the top of its head shines blue light in; a small patch of brain cells lights up, and the mouse rears up on its back legs.
+
+The method became known as optogenetics. It changed brain science, and on October 5, 2026, it won all three the Nobel Prize in Physiology or Medicine.
+
+Image description: Line portraits of the three winners: Karl Deisseroth, Peter Hegemann and Georg Nagel.
+
+The prize honored a tool for studying the brain, not an eye treatment. But just a year after Deisseroth's paper, someone had already taken it to the eye. In 2006, Zhuo-Hua Pan, a graduate of the University of Science and Technology of China working in the U.S., put the light gate into the eyes of blind mice. Their light-sensing cells were long gone, but cells deeper in the eye, which normally can't sense light, began to respond, and sent signals to the brain. The mice probably didn't regain useful sight. But the idea worked. Fifteen years later, a man in Paris became the first person to try it.
+
+Part two. How it works in the eye.
+
+As a child, you may have made a paper-cup telephone. Two cups are joined at the bottom by a string, pulled tight. One person speaks into one cup. The other holds the far cup to their ear, and hears them.
+
+Image description: A homemade paper-cup telephone: two white paper cups lie on their sides, joined by a thin red-and-white string. The string runs through the bottom of each cup and is tied to a paperclip that holds it in place.
+
+Seeing works the same way. Light is the sound. The speaking cup is the light-sensing cells at the back of your eye. The string is the nerves in your eye. The listening ear is your brain.
+
+The paper-cup telephone analogy, in three steps. Healthy eye: the cup catches the sound, and the ear hears it. With RP: the speaking cup is torn. The string is fine, but the ear hears nothing. After treatment: a simple new cup is tied to the string. The ear hears again, but the sound is faint and fuzzy.
+
+About two million people worldwide live with RP. In RP, the speaking cup slowly wears through. Usually the cells for dim light and side vision go first. That's why many people first notice trouble seeing at night, and a narrowing view. But for a long time, the string is still fine and the ear is still listening. The torn cup just can't catch the sound.
+
+Optogenetic treatment cuts off the torn cup and ties a new one to the string that's left. The new cup is smaller and simpler. It catches sound again, but the sound is faint and fuzzy. You have to lean in and practise to make it out. That's why the sight it gives is coarse and blurry.
+
+In practice, it's a single injection into the eye. The injection carries a modified virus that can't make anyone ill. The virus delivers instructions that teach surviving cells to sense light.
+
+One more thing matters: more than seventy genes can cause RP. The gene therapy approved in the U.S. and Europe targets just one of them, so it helps very few people. Optogenetics aims to work no matter which gene went wrong.
+
+A note on "inherited." RP is caused by gene changes, but that doesn't always mean someone else in the family had it: parents can carry a gene change without having symptoms. If you're wondering about your children, a genetic test and a genetic counselor can help. Our next article is all about RP.
+
+Part three. What has happened in people.
+
+The first patient. Paris, 2021.
+
+The first person to receive this treatment was a 58-year-old man in Paris, blind from RP for about forty years. In 2021, after an injection and months of practice with camera goggles, he could find objects on a table and count the white stripes of a crosswalk. A reporter described his new sight as a grainy world of black-and-white contrast. Without the goggles, he could not pick out any objects.
+
+United States. Nanoscope. M C O zero-ten, the furthest along.
+
+The furthest along is M C O zero-ten, from Nanoscope Therapeutics in the U.S. It is designed to work in ordinary light, without goggles. In its main trial, 18 people got the injection, and 9 got a pretend injection for comparison. They started so low that they couldn't read even the top letter of a normal eye chart. Four years later, about 4 in 10 treated people had gained three lines or more and kept it. Inflammation inside the eye was common and mostly controlled with steroid eye drops; no serious side effects caused by the treatment were reported. The FDA accepted the application in September 2026, with a decision expected in the first half of 2027.
+
+Two smaller programs have reported early results, both company-reported. In Japan, R V zero-zero-one helped 4 of 6 people with no light perception begin to sense light within a month; there was no comparison group. In China, Z M zero-two, from Zhongmou Therapeutics, is being tested at Beijing Tongren Hospital; the company says 5 of 6 patients gained about three lines, lasting a year. Full data haven't been published.
+
+What does "three lines" mean in daily life? In a walking test, people crossed a room at different light levels. 12 of the 18 treated people improved, but so did 3 of the 9 who had a pretend injection. That second number matters: people often do better on a test simply from practice and hope. So if a clinic says "my patients got better," ask: compared with whom? Without a group that got a pretend treatment, no one can tell whether the treatment did anything.
+
+The walking test, side by side: of the treated group, 12 of 18 improved. Of the pretend-injection group, 3 of 9 improved.
+
+In everyday terms, that might mean finding a doorway, or knowing someone has walked into the room. People treated with M C O zero-ten have described it in their own words: finding the plate and cutlery on a table, or noticing a car moving nearby.
+
+Part four. What it cannot do yet.
+
+The new sight is real, but it is not normal vision. This is the part headlines tend to leave out.
+
+One. Simple and blurry. Most people can sense light, notice shapes or find objects, but not read. Some approaches still depend on goggles.
+
+Two. Tested only in very advanced disease. Whether it would help or harm someone who still has useful sight is not known.
+
+Three. The evidence is thin. The groups are small, most numbers come from the companies, and some studies had no comparison group.
+
+Four. Joining a trial asks a lot. Repeated visits, often far from home, an injection into the eye, months of practice, and a chance of getting the pretend injection.
+
+Part five. What you can do today.
+
+One. If you still have useful sight, protect it. The trials so far are only for people with very little sight left. Earlier on, the most useful step is regular check-ups with an eye doctor: RP can come with cataracts or swelling in the centre of the retina, and these can often be treated. Go promptly if the centre of your vision suddenly blurs or warps, or if things grow hazier and glare gets worse. Ask your doctor about a low-vision clinic, whether sunglasses would help with glare, and whether any supplement is right for you.
+
+Two. Ask about genetic testing. Knowing which gene is involved helps your family, and it decides whether you can join a trial later. If you were tested years ago, it's worth asking again. To find trials, search china drug trials dot org dot c n in China, or Clinical Trials dot gov elsewhere.
+
+Three. Use the tools that work today. A phone screen reader, VoiceOver on iPhone or TalkBack on Android, works in Chinese and English. A white cane and orientation and mobility training matter too. In China, your local Disabled Persons' Federation can point you to devices and training.
+
+Four. Be careful with paid "cures." No treatment can cure RP, at any price. Real trials don't charge patients large fees to join. If the answer is vague, ask your own eye doctor first.
+
+Before you pay, ask one question: can I find this on an official clinical trial registry?
+
+It is early, but it is also real.
+
+Coming next: What is RP, really? What goes wrong in the eye, why it changes over time, and how it's inherited, explained from the beginning. After that: what supplements can and can't do.
+
+Write to us. If you live with RP: what's the one thing you wish someone had explained to you when you were first diagnosed? Leave a comment, or write to duchamp journal at gmail dot com. We read every message.
+
+One article to share, one invitation to a real conversation. Duchamp Journal: Chinese and English, text and audio together. A non-profit journal founded by high-school students in Guangzhou and New York. The full list of sources is in the written article.
+
+This audio edition was read by an AI voice.
