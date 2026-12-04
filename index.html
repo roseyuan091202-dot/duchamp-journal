@@ -38,9 +38,9 @@
 
   /* top bar */
   .top{border-bottom:1px solid var(--rule);background:var(--paper);position:sticky;top:0;z-index:5}
-  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:80px}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:112px}
   .brand{display:flex;align-items:center;gap:14px;text-decoration:none;flex:0 0 auto}
-  .brand img{height:56px;width:auto}
+  .brand img{height:92px;width:auto}
   .brand span{font-family:var(--head);font-size:19px;line-height:1.2}
   .brand b{font-family:var(--sc);font-weight:400;letter-spacing:.12em;margin-left:6px}
   .bar{display:flex;align-items:center;gap:22px}
@@ -212,7 +212,8 @@
   }
   @media (max-width:600px){
     .brand span{font-size:15px}
-    .brand img{height:44px;width:auto}
+    .brand img{height:64px;width:auto}
+    .top .wrap{min-height:80px}
     .tog{padding:8px 10px;font-size:13px}
     .card{grid-template-columns:110px minmax(0,1fr);gap:16px}
     .card h3{font-size:20px}
@@ -228,7 +229,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./" aria-label="Duchamp Journal 笃象"><img src="assets/logo-mark.png" alt=""><span>Duchamp Journal<b>笃象</b></span></a>
+    <a class="brand" href="./" aria-label="Duchamp Journal 笃象"><img src="assets/logo-full.png" alt=""></a>
     <div class="bar">
       <nav aria-label="Sections"><ul>
         <li><a href="#articles"><span class="en">Articles</span><span class="zh">文章</span></a></li>
