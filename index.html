@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Duchamp Journal 笃象 · English archive</title>
-<meta name="description" content="Duchamp Journal is a bilingual, non-profit science journal started by high-school students in Guangzhou and New York. Every piece is published in Chinese and English, as text and as audio.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="description" content="Duchamp Journal is a bilingual, non-profit journal of science, art and literature, started by high-school students in Guangzhou and New York. Every piece is published in Chinese and English, as text and as audio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Noto+Serif+SC:wght@400&display=swap" rel="stylesheet">
@@ -37,10 +38,10 @@
 
   /* top bar */
   .top{border-bottom:1px solid var(--rule);background:var(--paper);position:sticky;top:0;z-index:5}
-  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
-  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:0 0 auto}
-  .brand img{width:42px;height:42px;object-fit:contain}
-  .brand span{font-family:var(--head);font-size:17px}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:80px}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;flex:0 0 auto}
+  .brand img{height:56px;width:auto}
+  .brand span{font-family:var(--head);font-size:19px;line-height:1.2}
   .brand b{font-family:var(--sc);font-weight:400;letter-spacing:.12em;margin-left:6px}
   .bar{display:flex;align-items:center;gap:22px}
   nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:15px}
@@ -195,7 +196,7 @@
   }
   @media (max-width:600px){
     .brand span{font-size:15px}
-    .brand img{width:34px;height:34px}
+    .brand img{height:44px;width:auto}
     .tog{padding:8px 10px;font-size:13px}
     .card{grid-template-columns:110px minmax(0,1fr);gap:16px}
     .card h3{font-size:20px}
@@ -211,7 +212,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/logo-lockup.png" alt="Duchamp Journal 笃象"><span>Duchamp Journal<b>笃象</b></span></a>
+    <a class="brand" href="./" aria-label="Duchamp Journal 笃象"><img src="assets/logo-mark.png" alt=""><span>Duchamp Journal<b>笃象</b></span></a>
     <div class="bar">
       <nav aria-label="Sections"><ul>
         <li><a href="#articles"><span class="en">Articles</span><span class="zh">文章</span></a></li>
@@ -231,9 +232,9 @@
 <main>
   <section class="mast">
     <div class="wrap">
-      <h1><span class="en">Science, explained by asking <em>why it matters.</em></span><span class="zh">科学，从<em>“为什么重要”</em>讲起。</span></h1>
+      <h1><span class="en">Science and the arts, explored by asking <em>why they matter.</em></span><span class="zh">科学与人文，从<em>“为什么重要”</em>讲起。</span></h1>
       <div class="lede">
-        <p><span class="en">Duchamp Journal is a non-profit science journal started by high-school students in Guangzhou and New York. We write about biology, biomedical science and engineering for every reader, including readers who listen rather than look. Every piece comes out in Chinese and English, as text and as audio.</span><span class="zh">笃象（Duchamp Journal）是一份由广州和纽约的高中生发起的公益科普刊物。我们写生物、生物医学与工程，写给每一位读者，也写给用耳朵而不是用眼睛读文章的人。每一篇都同时以中文和英文、文字和音频发布。</span></p>
+        <p><span class="en">Duchamp Journal is a bilingual, non-profit journal started by high-school students in Guangzhou and New York. We write about science, art and literature, and much of our work comes back to one question: how people perceive the world, including people who do it without their eyes. Every piece comes out in Chinese and English, as text and as audio.</span><span class="zh">笃象（Duchamp Journal）是一份由广州和纽约的高中生发起的双语公益刊物。我们写科学，也写艺术与文学，很多文章都绕回同一个问题：人是怎样感知世界的，包括不用眼睛去感知的人。每一篇都同时以中文和英文、文字和音频发布。</span></p>
         <ul class="facts">
           <li><strong><span class="en">Bilingual</span><span class="zh">中英双语</span></strong><span class="en">Chinese and English, published side by side</span><span class="zh">中文和英文版本同时发布</span></li>
           <li><strong><span class="en">Accessible by design</span><span class="zh">为无障碍而设计</span></strong><span class="en">Every heading, image description and caption is real text, so it can be read aloud</span><span class="zh">每个标题、图像描述和图注都是真实文字，可以被朗读出来</span></li>
@@ -364,11 +365,11 @@
     <div class="wrap">
       <div class="intro">
         <h2 id="work-h" class="big"><span class="en">Make the next issue with us.</span><span class="zh">和我们一起，做下一期。</span></h2>
-        <p><span class="en">We are looking for partners who share our belief that science should reach everyone, including people who cannot see the page. You do not need to be a scientist to work with us. You need to be curious, and willing to ask why something matters.</span><span class="zh">我们在寻找同样相信“科学应该抵达每一个人”的伙伴，包括看不见纸面的人。和我们合作，不需要是科学家，只需要好奇，并且愿意追问一件事为什么重要。</span></p>
+        <p><span class="en">We are looking for partners who share our belief that science and art should reach everyone, including people who cannot see the page. You do not need to be a scientist or a writer to work with us. You need to be curious, and willing to ask why something matters.</span><span class="zh">我们在寻找同样相信“科学与艺术应该抵达每一个人”的伙伴，包括看不见纸面的人。和我们合作，不需要是科学家或作家，只需要好奇，并且愿意追问一件事为什么重要。</span></p>
       </div>
       <ul class="offers">
         <li><h3><span class="en">Student contributors</span><span class="zh">学生投稿与参与</span></h3><p><span class="en">Students write, translate, record the audio edition or proofread the braille edition alongside our editors, and are credited by name.</span><span class="zh">学生可以和我们的编辑一起写作、翻译、录制音频版或校对盲文版，并以本名署名。</span></p></li>
-        <li><h3><span class="en">Workshops on accessible science writing</span><span class="zh">无障碍科普写作工作坊</span></h3><p><span class="en">We can teach what we practise: explaining research in plain words, and writing image descriptions and audio-first articles.</span><span class="zh">我们可以教我们正在做的事：用大白话解释研究，写图像描述，写先照顾听众的文章。</span></p></li>
+        <li><h3><span class="en">Workshops on accessible writing</span><span class="zh">无障碍写作工作坊</span></h3><p><span class="en">We can teach what we practise: explaining research and art in plain words, and writing image descriptions and audio-first articles.</span><span class="zh">我们可以教我们正在做的事：用大白话讲清楚研究和艺术，写图像描述，写先照顾听众的文章。</span></p></li>
         <li><h3><span class="en">Articles for discussion</span><span class="zh">可供讨论的文章</span></h3><p><span class="en">Our bilingual pieces are short and built around one question, which makes them easy to read and discuss in a class.</span><span class="zh">我们的双语文章篇幅不长，每篇围绕一个问题，很适合在课堂上阅读和讨论。</span></p></li>
       </ul>
       <div class="cta">
@@ -401,7 +402,7 @@
     <div>
       <p class="close"><span class="en">One article, one invitation: not how it works, but why it matters.</span><span class="zh">一篇文章分享，一场真诚探讨的邀请。</span></p>
       <p><span class="en">Duchamp Journal 笃象 · Guangzhou and New York</span><span class="zh">笃象 Duchamp Journal · 广州与纽约</span></p>
-      <p><span class="en">A non-profit journal founded by high-school students</span><span class="zh">由高中生发起的公益科普刊物</span></p>
+      <p><span class="en">A non-profit journal founded by high-school students</span><span class="zh">由高中生发起的双语公益刊物</span></p>
       <p><a href="mailto:duchampjournal@gmail.com">duchampjournal@gmail.com</a></p>
       <p><span class="en">Our full website is on its way. Until then, this page collects our English editions.</span><span class="zh">我们的完整网站正在建设中。在此之前，这里收录我们文章的英文版。</span></p>
     </div>
